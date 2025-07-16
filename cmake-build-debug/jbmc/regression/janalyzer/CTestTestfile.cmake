@@ -1,0 +1,14 @@
+# CMake generated Testfile for 
+# Source directory: C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer
+# Build directory: C:/Users/HUY/Desktop/cbmc/cmake-build-debug/jbmc/regression/janalyzer
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.
+add_test(janalyzer-CORE "perl" "C:/Users/HUY/Desktop/cbmc/regression/test.pl" "-e" "-p" "-c" "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/bin/janalyzer.exe" "-C")
+set_tests_properties(janalyzer-CORE PROPERTIES  LABELS "CORE;CBMC" WORKING_DIRECTORY "C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer" _BACKTRACE_TRIPLES "C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;16;add_test;C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;29;add_test_pl_profile;C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer/CMakeLists.txt;1;add_test_pl_tests;C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer/CMakeLists.txt;0;")
+add_test(janalyzer-THOROUGH "perl" "C:/Users/HUY/Desktop/cbmc/regression/test.pl" "-e" "-p" "-c" "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/bin/janalyzer.exe" "-T")
+set_tests_properties(janalyzer-THOROUGH PROPERTIES  LABELS "THOROUGH;CBMC" WORKING_DIRECTORY "C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer" _BACKTRACE_TRIPLES "C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;16;add_test;C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;30;add_test_pl_profile;C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer/CMakeLists.txt;1;add_test_pl_tests;C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer/CMakeLists.txt;0;")
+add_test(janalyzer-FUTURE "perl" "C:/Users/HUY/Desktop/cbmc/regression/test.pl" "-e" "-p" "-c" "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/bin/janalyzer.exe" "-F")
+set_tests_properties(janalyzer-FUTURE PROPERTIES  LABELS "FUTURE;CBMC" WORKING_DIRECTORY "C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer" _BACKTRACE_TRIPLES "C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;16;add_test;C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;31;add_test_pl_profile;C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer/CMakeLists.txt;1;add_test_pl_tests;C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer/CMakeLists.txt;0;")
+add_test(janalyzer-KNOWNBUG "perl" "C:/Users/HUY/Desktop/cbmc/regression/test.pl" "-e" "-p" "-c" "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/bin/janalyzer.exe" "-K")
+set_tests_properties(janalyzer-KNOWNBUG PROPERTIES  LABELS "KNOWNBUG;CBMC" WORKING_DIRECTORY "C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer" _BACKTRACE_TRIPLES "C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;16;add_test;C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;32;add_test_pl_profile;C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer/CMakeLists.txt;1;add_test_pl_tests;C:/Users/HUY/Desktop/cbmc/jbmc/regression/janalyzer/CMakeLists.txt;0;")

@@ -1,0 +1,424 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "lib/libpointer-analysis.a"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"add_custom_command",
+			"make_inc",
+			"target_link_libraries",
+			"target_include_directories",
+			"generic_includes"
+		],
+		"files" : 
+		[
+			"src/pointer-analysis/CMakeLists.txt",
+			"src/ansi-c/CMakeLists.txt",
+			"src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 2,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 8,
+				"parent" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 63,
+				"parent" : 2
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 16,
+				"parent" : 4
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 6,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 4,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 2,
+				"line" : 65,
+				"parent" : 7
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : " -Wall -Wpedantic -Werror -Wswitch-enum          -Wno-deprecated-declarations -Wno-maybe-uninitialized -g -std=c++17 -fdiagnostics-color=always"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 6,
+					"define" : "HAVE_MINISAT2"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "SATCHECK_MINISAT2"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "__STDC_FORMAT_MACROS"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "__STDC_LIMIT_MACROS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 8,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/pointer-analysis"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/pointer-analysis"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/util"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/util"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/big-int"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/big-int"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/langapi"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/langapi"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/analyses"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/analyses"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/goto-programs"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/goto-programs"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/assembler"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/assembler"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/linking"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/linking"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/ansi-c"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/ansi-c"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/solvers"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/solvers"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/minisat2-src"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					0
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				3,
+				6,
+				8,
+				10,
+				12,
+				14,
+				17,
+				19
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "converter::@d4e5faa1e88e614cff65"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "file_converter::@d4e5faa1e88e614cff65"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "assembler::@f985f8ac03fc51afb1a3"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "big-int::@e34b00b6e667d9dd38d4"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "langapi::@46ac75d99c538e770301"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "solvers::@02f782cf707058e3539c"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "minisat2-condensed::@b933911b41e65d6019a1"
+		}
+	],
+	"id" : "pointer-analysis::@7e92cfc64659558db7f9",
+	"name" : "pointer-analysis",
+	"nameOnDisk" : "libpointer-analysis.a",
+	"paths" : 
+	{
+		"build" : "src/pointer-analysis",
+		"source" : "src/pointer-analysis"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				3,
+				6,
+				8,
+				10,
+				12,
+				14,
+				17,
+				19
+			]
+		},
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				1,
+				2,
+				4,
+				5,
+				7,
+				9,
+				11,
+				13,
+				15,
+				16,
+				18,
+				20,
+				21
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/pointer-analysis/add_failed_symbols.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/add_failed_symbols.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/dereference_callback.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/pointer-analysis/goto_program_dereference.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/goto_program_dereference.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/object_numbering.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/pointer-analysis/show_value_sets.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/show_value_sets.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/pointer-analysis/value_set.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/value_set.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/pointer-analysis/value_set_analysis.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/value_set_analysis.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/pointer-analysis/value_set_analysis_fi.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/value_set_analysis_fi.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/pointer-analysis/value_set_dereference.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/value_set_dereference.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/value_set_domain.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/pointer-analysis/value_set_domain_fi.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/value_set_domain_fi.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/pointer-analysis/value_set_fi.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/value_set_fi.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/pointer-analysis/value_sets.h",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

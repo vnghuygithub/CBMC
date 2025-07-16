@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "regression/goto-harness-multi-file-project",
+		"source" : "regression/goto-harness-multi-file-project"
+	}
+}

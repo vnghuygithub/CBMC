@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "regression/cbmc-incr-oneloop",
+		"source" : "regression/cbmc-incr-oneloop"
+	}
+}

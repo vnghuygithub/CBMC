@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "regression/goto-cc-regression-gh-issue-5380",
+		"source" : "regression/goto-cc-regression-gh-issue-5380"
+	}
+}

@@ -1,0 +1,266 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "bin/crangler.exe"
+		},
+		{
+			"path" : "bin/crangler.pdb"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"install",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"src/crangler/CMakeLists.txt",
+			"src/util/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 23,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 26,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 24,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 16,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 51,
+				"parent" : 5
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 53,
+				"parent" : 5
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : " -Wall -Wpedantic -Werror -Wswitch-enum          -Wno-deprecated-declarations -Wno-maybe-uninitialized -g -std=c++17 -fdiagnostics-color=always"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/crangler"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/crangler"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/big-int"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/big-int"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/util"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/util"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/langapi"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/langapi"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/json"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/json"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					0
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "big-int::@e34b00b6e667d9dd38d4"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "json::@1ddba6983792434d3c19"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "langapi::@46ac75d99c538e770301"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "crangler-lib::@4d921c34dd53c4778788"
+		}
+	],
+	"id" : "crangler::@4d921c34dd53c4778788",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 2,
+				"path" : "bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "C:/Program Files (x86)/CBMC"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-Wall -Wpedantic -Werror -Wswitch-enum          -Wno-deprecated-declarations -Wno-maybe-uninitialized -g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "lib\\libcrangler-lib.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libjson.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libutil.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "lib\\liblangapi.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libutil.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "lib\\liblangapi.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libbig-int.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "-ldbghelp",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "crangler",
+	"nameOnDisk" : "crangler.exe",
+	"paths" : 
+	{
+		"build" : "src/crangler",
+		"source" : "src/crangler"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/crangler/crangler_main.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

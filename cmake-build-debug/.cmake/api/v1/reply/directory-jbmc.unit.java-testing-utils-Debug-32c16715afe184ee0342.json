@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "jbmc/unit/java-testing-utils",
+		"source" : "jbmc/unit/java-testing-utils"
+	}
+}

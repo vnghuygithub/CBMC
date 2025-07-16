@@ -1,0 +1,417 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "bin/goto-bmc.exe"
+		},
+		{
+			"path" : "bin/goto-bmc.pdb"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"target_link_libraries",
+			"target_include_directories",
+			"generic_includes"
+		],
+		"files" : 
+		[
+			"src/goto-bmc/CMakeLists.txt",
+			"src/libcprover-cpp/CMakeLists.txt",
+			"src/goto-instrument/CMakeLists.txt",
+			"src/util/CMakeLists.txt",
+			"src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 2,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 6,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 53,
+				"parent" : 3
+			},
+			{
+				"file" : 2
+			},
+			{
+				"command" : 1,
+				"file" : 2,
+				"line" : 10,
+				"parent" : 5
+			},
+			{
+				"file" : 3
+			},
+			{
+				"command" : 1,
+				"file" : 3,
+				"line" : 53,
+				"parent" : 7
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 4,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 4,
+				"line" : 65,
+				"parent" : 9
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : " -Wall -Wpedantic -Werror -Wswitch-enum          -Wno-deprecated-declarations -Wno-maybe-uninitialized -g -std=c++17 -fdiagnostics-color=always"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 10,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src"
+				},
+				{
+					"backtrace" : 10,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src"
+				},
+				{
+					"backtrace" : 10,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/goto-bmc"
+				},
+				{
+					"backtrace" : 10,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/goto-bmc"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/libcprover-cpp"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/libcprover-cpp"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					0
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "analyses::@796b82c6f64960873bdc"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "assembler::@f985f8ac03fc51afb1a3"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "big-int::@e34b00b6e667d9dd38d4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "cpp::@75938a602bfe1332d7ce"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "xml::@fd4282ee4764f9e1e823"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "goto-checker::@021c067bdc7cf78ff958"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "goto-symex::@cd3be16423331f56f552"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "json::@1ddba6983792434d3c19"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "json-symtab-language::@041b6a445daf18580e9a"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "langapi::@46ac75d99c538e770301"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "solvers::@02f782cf707058e3539c"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "minisat2-condensed::@b933911b41e65d6019a1"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "statement-list::@3cd655583de7c6df3cc8"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "cbmc-lib::@6a8c328c213cc1a61d6b"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "goto-instrument-lib::@69de75863a759dee5550"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "cprover-api-cpp::@1275900012672fccf0fe"
+		}
+	],
+	"id" : "goto-bmc::@d553537ab8d091c47939",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-Wall -Wpedantic -Werror -Wswitch-enum          -Wno-deprecated-declarations -Wno-maybe-uninitialized -g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "lib\\libcprover.6.5.0.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libcbmc-lib.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libgoto-checker.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libgoto-instrument-lib.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libxml.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libjson-symtab-language.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libjson.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libstatement-list.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libgoto-symex.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "lib\\libcpp.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libgoto-programs.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libansi-c.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libanalyses.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\liblinking.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libpointer-analysis.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libgoto-programs.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libansi-c.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libanalyses.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\liblinking.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libpointer-analysis.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libassembler.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libsolvers.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libminisat2-condensed.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libutil.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\liblangapi.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libutil.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\liblangapi.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libbig-int.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "-ldbghelp",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "goto-bmc",
+	"nameOnDisk" : "goto-bmc.exe",
+	"paths" : 
+	{
+		"build" : "src/goto-bmc",
+		"source" : "src/goto-bmc"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1
+			]
+		},
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/goto-bmc/goto_bmc_main.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/goto-bmc/goto_bmc_parse_options.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/goto-bmc/goto_bmc_parse_options.h",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "EXECUTABLE"
+}

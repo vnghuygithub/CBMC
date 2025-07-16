@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "regression/goto-bmc/goto-bmc-symex-ready-goto",
+		"source" : "regression/goto-bmc/goto-bmc-symex-ready-goto"
+	}
+}

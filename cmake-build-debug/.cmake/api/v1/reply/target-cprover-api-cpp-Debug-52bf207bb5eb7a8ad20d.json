@@ -1,0 +1,408 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "lib/libcprover.6.5.0.a"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"install",
+			"add_custom_command",
+			"target_link_libraries",
+			"target_include_directories",
+			"generic_includes"
+		],
+		"files" : 
+		[
+			"src/libcprover-cpp/CMakeLists.txt",
+			"src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 7,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 93,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 79,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 53,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 10,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 65,
+				"parent" : 5
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : " -Wall -Wpedantic -Werror -Wswitch-enum          -Wno-deprecated-declarations -Wno-maybe-uninitialized -g -std=c++17 -fdiagnostics-color=always"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 4,
+					"define" : "HAVE_MINISAT2"
+				},
+				{
+					"backtrace" : 4,
+					"define" : "SATCHECK_MINISAT2"
+				},
+				{
+					"backtrace" : 4,
+					"define" : "__STDC_FORMAT_MACROS"
+				},
+				{
+					"backtrace" : 4,
+					"define" : "__STDC_LIMIT_MACROS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/libcprover-cpp"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/libcprover-cpp"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/minisat2-src"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/util"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/util"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/big-int"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/big-int"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/langapi"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/langapi"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/goto-programs"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/goto-programs"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/assembler"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/assembler"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/analyses"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/analyses"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/pointer-analysis"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/pointer-analysis"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/solvers"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/solvers"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/linking"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/linking"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/ansi-c"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/ansi-c"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/goto-instrument"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/goto-instrument"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/cpp"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/cpp"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/goto-symex"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/goto-symex"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/xmllang"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/xmllang"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/json"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/json"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/goto-checker"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/goto-checker"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/json-symtab-language"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/json-symtab-language"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/statement-list"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/statement-list"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/cbmc"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/cbmc"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					0
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "analyses::@796b82c6f64960873bdc"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "assembler::@f985f8ac03fc51afb1a3"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "big-int::@e34b00b6e667d9dd38d4"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "cpp::@75938a602bfe1332d7ce"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "xml::@fd4282ee4764f9e1e823"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "goto-checker::@021c067bdc7cf78ff958"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "goto-symex::@cd3be16423331f56f552"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "json::@1ddba6983792434d3c19"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "json-symtab-language::@041b6a445daf18580e9a"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "langapi::@46ac75d99c538e770301"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "solvers::@02f782cf707058e3539c"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "minisat2-condensed::@b933911b41e65d6019a1"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "statement-list::@3cd655583de7c6df3cc8"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "cbmc-lib::@6a8c328c213cc1a61d6b"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "goto-instrument-lib::@69de75863a759dee5550"
+		}
+	],
+	"id" : "cprover-api-cpp::@1275900012672fccf0fe",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 2,
+				"path" : "lib"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "C:/Program Files (x86)/CBMC"
+		}
+	},
+	"name" : "cprover-api-cpp",
+	"nameOnDisk" : "libcprover.6.5.0.a",
+	"paths" : 
+	{
+		"build" : "src/libcprover-cpp",
+		"source" : "src/libcprover-cpp"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/libcprover-cpp/api.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/libcprover-cpp/api_options.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/libcprover-cpp/verification_result.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

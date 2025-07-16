@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "jbmc/regression/jbmc-json-ui",
+		"source" : "jbmc/regression/jbmc-json-ui"
+	}
+}

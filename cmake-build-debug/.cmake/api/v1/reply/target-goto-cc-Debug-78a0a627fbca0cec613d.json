@@ -1,0 +1,484 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "bin/goto-cl.exe"
+		},
+		{
+			"path" : "bin/goto-cl.pdb"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"install",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"src/goto-cc/CMakeLists.txt",
+			"src/goto-programs/CMakeLists.txt",
+			"src/analyses/CMakeLists.txt",
+			"src/solvers/CMakeLists.txt",
+			"src/util/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 24,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 27,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 25,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 10,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 6,
+				"parent" : 5
+			},
+			{
+				"file" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 10,
+				"parent" : 7
+			},
+			{
+				"file" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 3,
+				"line" : 86,
+				"parent" : 9
+			},
+			{
+				"file" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 4,
+				"line" : 53,
+				"parent" : 11
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : " -Wall -Wpedantic -Werror -Wswitch-enum          -Wno-deprecated-declarations -Wno-maybe-uninitialized -g -std=c++17 -fdiagnostics-color=always"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 3,
+					"define" : "HAVE_MINISAT2"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SATCHECK_MINISAT2"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "__STDC_FORMAT_MACROS"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "__STDC_LIMIT_MACROS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/goto-cc"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/goto-cc"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/big-int"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/big-int"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/goto-programs"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/goto-programs"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/util"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/util"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/langapi"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/langapi"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/assembler"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/assembler"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/analyses"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/analyses"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/pointer-analysis"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/pointer-analysis"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/solvers"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/solvers"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/minisat2-src"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/linking"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/linking"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/ansi-c"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/ansi-c"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/json"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/json"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/cpp"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/cpp"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/xmllang"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/xmllang"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					0
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "analyses::@796b82c6f64960873bdc"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "assembler::@f985f8ac03fc51afb1a3"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "big-int::@e34b00b6e667d9dd38d4"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "cpp::@75938a602bfe1332d7ce"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "xml::@fd4282ee4764f9e1e823"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "json::@1ddba6983792434d3c19"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "langapi::@46ac75d99c538e770301"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "solvers::@02f782cf707058e3539c"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "minisat2-condensed::@b933911b41e65d6019a1"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "goto-cc-lib::@62e4de93be65054cfca9"
+		}
+	],
+	"id" : "goto-cc::@62e4de93be65054cfca9",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 2,
+				"path" : "bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "C:/Program Files (x86)/CBMC"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-Wall -Wpedantic -Werror -Wswitch-enum          -Wno-deprecated-declarations -Wno-maybe-uninitialized -g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "lib\\libgoto-cc-lib.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libjson.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libcpp.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libgoto-programs.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\liblinking.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libansi-c.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "lib\\libanalyses.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "lib\\libpointer-analysis.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libgoto-programs.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\liblinking.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libansi-c.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "lib\\libanalyses.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "lib\\libpointer-analysis.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "lib\\libsolvers.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 10,
+				"fragment" : "lib\\libminisat2-condensed.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libxml.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libassembler.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libutil.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\liblangapi.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libutil.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\liblangapi.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\libbig-int.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 12,
+				"fragment" : "-ldbghelp",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "goto-cc",
+	"nameOnDisk" : "goto-cl.exe",
+	"paths" : 
+	{
+		"build" : "src/goto-cc",
+		"source" : "src/goto-cc"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/goto-cc/goto_cc_main.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

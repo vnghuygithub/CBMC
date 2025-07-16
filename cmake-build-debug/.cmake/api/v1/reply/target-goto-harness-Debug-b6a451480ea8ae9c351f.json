@@ -1,0 +1,664 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "bin/goto-harness.exe"
+		},
+		{
+			"path" : "bin/goto-harness.pdb"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"install",
+			"target_link_libraries",
+			"target_include_directories",
+			"generic_includes"
+		],
+		"files" : 
+		[
+			"src/goto-harness/CMakeLists.txt",
+			"src/goto-instrument/CMakeLists.txt",
+			"src/goto-programs/CMakeLists.txt",
+			"src/solvers/CMakeLists.txt",
+			"src/util/CMakeLists.txt",
+			"src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 2,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 12,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 5,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 10,
+				"parent" : 4
+			},
+			{
+				"file" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 6,
+				"parent" : 6
+			},
+			{
+				"file" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 3,
+				"line" : 86,
+				"parent" : 8
+			},
+			{
+				"file" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 4,
+				"line" : 51,
+				"parent" : 10
+			},
+			{
+				"command" : 2,
+				"file" : 4,
+				"line" : 53,
+				"parent" : 10
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 3,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 5,
+				"line" : 65,
+				"parent" : 13
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : " -Wall -Wpedantic -Werror -Wswitch-enum          -Wno-deprecated-declarations -Wno-maybe-uninitialized -g -std=c++17 -fdiagnostics-color=always"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 3,
+					"define" : "HAVE_MINISAT2"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SATCHECK_MINISAT2"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "__STDC_FORMAT_MACROS"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "__STDC_LIMIT_MACROS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 14,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/goto-harness"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/goto-harness"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/util"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/util"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/big-int"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/big-int"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/langapi"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/langapi"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/goto-programs"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/goto-programs"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/assembler"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/assembler"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/analyses"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/analyses"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/pointer-analysis"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/pointer-analysis"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/solvers"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/solvers"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/minisat2-src"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/linking"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/linking"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/ansi-c"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/ansi-c"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/goto-instrument"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/goto-instrument"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/cpp"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/cpp"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/goto-symex"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/goto-symex"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/xmllang"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/xmllang"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/json"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/json"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/src/json-symtab-language"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HUY/Desktop/cbmc/src/json-symtab-language"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					0
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				1,
+				4,
+				6,
+				8,
+				9,
+				11,
+				14
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "analyses::@796b82c6f64960873bdc"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "assembler::@f985f8ac03fc51afb1a3"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "big-int::@e34b00b6e667d9dd38d4"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "cpp::@75938a602bfe1332d7ce"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "xml::@fd4282ee4764f9e1e823"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "goto-symex::@cd3be16423331f56f552"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "json::@1ddba6983792434d3c19"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "json-symtab-language::@041b6a445daf18580e9a"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "langapi::@46ac75d99c538e770301"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "solvers::@02f782cf707058e3539c"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "minisat2-condensed::@b933911b41e65d6019a1"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "goto-instrument-lib::@69de75863a759dee5550"
+		}
+	],
+	"id" : "goto-harness::@eb6d72b14ddf6541bb96",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 2,
+				"path" : "bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "C:/Program Files (x86)/CBMC"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-Wall -Wpedantic -Werror -Wswitch-enum          -Wno-deprecated-declarations -Wno-maybe-uninitialized -g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "lib\\libutil.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "lib\\libgoto-programs.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "lib\\libgoto-instrument-lib.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "lib\\libjson.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "lib\\libjson-symtab-language.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "lib\\libcpp.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "lib\\libgoto-symex.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "lib\\libgoto-programs.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "lib\\libanalyses.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "lib\\liblinking.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "lib\\libansi-c.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "lib\\libpointer-analysis.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "lib\\libgoto-programs.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "lib\\libanalyses.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "lib\\liblinking.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "lib\\libansi-c.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "lib\\libpointer-analysis.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "lib\\libassembler.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "lib\\libxml.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "lib\\libsolvers.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 9,
+				"fragment" : "lib\\libminisat2-condensed.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "lib\\libjson.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "lib\\libutil.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 11,
+				"fragment" : "lib\\liblangapi.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "lib\\libutil.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 11,
+				"fragment" : "lib\\liblangapi.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 11,
+				"fragment" : "lib\\libbig-int.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 12,
+				"fragment" : "-ldbghelp",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "goto-harness",
+	"nameOnDisk" : "goto-harness.exe",
+	"paths" : 
+	{
+		"build" : "src/goto-harness",
+		"source" : "src/goto-harness"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				0,
+				2,
+				3,
+				5,
+				7,
+				10,
+				12,
+				13,
+				15
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				1,
+				4,
+				6,
+				8,
+				9,
+				11,
+				14
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"path" : "src/goto-harness/common_harness_generator_options.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/goto-harness/function_call_harness_generator.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/goto-harness/function_call_harness_generator.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/goto-harness/function_harness_generator_options.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/goto-harness/goto_harness_generator.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/goto-harness/goto_harness_generator.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/goto-harness/goto_harness_generator_factory.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/goto-harness/goto_harness_generator_factory.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/goto-harness/goto_harness_main.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/goto-harness/goto_harness_parse_options.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/goto-harness/goto_harness_parse_options.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/goto-harness/memory_snapshot_harness_generator.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/goto-harness/memory_snapshot_harness_generator.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/goto-harness/memory_snapshot_harness_generator_options.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/goto-harness/recursive_initialization.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "src/goto-harness/recursive_initialization.h",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

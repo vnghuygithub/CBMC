@@ -1,0 +1,57 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"src/libcprover-cpp/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 93,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "lib",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"lib/libcprover.6.5.0.a"
+			],
+			"targetId" : "cprover-api-cpp::@1275900012672fccf0fe",
+			"targetIndex" : 12,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "lib",
+			"destination" : "include/cprover",
+			"paths" : 
+			[
+				"src/libcprover-cpp/api.h",
+				"src/libcprover-cpp/api_options.h",
+				"src/libcprover-cpp/verification_result.h"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "src/libcprover-cpp",
+		"source" : "src/libcprover-cpp"
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "jbmc/regression/jbmc-generics",
+		"source" : "jbmc/regression/jbmc-generics"
+	}
+}

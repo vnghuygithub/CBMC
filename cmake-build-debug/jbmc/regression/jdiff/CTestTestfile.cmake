@@ -1,0 +1,14 @@
+# CMake generated Testfile for 
+# Source directory: C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff
+# Build directory: C:/Users/HUY/Desktop/cbmc/cmake-build-debug/jbmc/regression/jdiff
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.
+add_test(jdiff-CORE "perl" "C:/Users/HUY/Desktop/cbmc/regression/test.pl" "-e" "-p" "-c" "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/bin/jdiff.exe" "-C")
+set_tests_properties(jdiff-CORE PROPERTIES  LABELS "CORE;CBMC" WORKING_DIRECTORY "C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff" _BACKTRACE_TRIPLES "C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;16;add_test;C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;29;add_test_pl_profile;C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff/CMakeLists.txt;1;add_test_pl_tests;C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff/CMakeLists.txt;0;")
+add_test(jdiff-THOROUGH "perl" "C:/Users/HUY/Desktop/cbmc/regression/test.pl" "-e" "-p" "-c" "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/bin/jdiff.exe" "-T")
+set_tests_properties(jdiff-THOROUGH PROPERTIES  LABELS "THOROUGH;CBMC" WORKING_DIRECTORY "C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff" _BACKTRACE_TRIPLES "C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;16;add_test;C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;30;add_test_pl_profile;C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff/CMakeLists.txt;1;add_test_pl_tests;C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff/CMakeLists.txt;0;")
+add_test(jdiff-FUTURE "perl" "C:/Users/HUY/Desktop/cbmc/regression/test.pl" "-e" "-p" "-c" "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/bin/jdiff.exe" "-F")
+set_tests_properties(jdiff-FUTURE PROPERTIES  LABELS "FUTURE;CBMC" WORKING_DIRECTORY "C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff" _BACKTRACE_TRIPLES "C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;16;add_test;C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;31;add_test_pl_profile;C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff/CMakeLists.txt;1;add_test_pl_tests;C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff/CMakeLists.txt;0;")
+add_test(jdiff-KNOWNBUG "perl" "C:/Users/HUY/Desktop/cbmc/regression/test.pl" "-e" "-p" "-c" "C:/Users/HUY/Desktop/cbmc/cmake-build-debug/bin/jdiff.exe" "-K")
+set_tests_properties(jdiff-KNOWNBUG PROPERTIES  LABELS "KNOWNBUG;CBMC" WORKING_DIRECTORY "C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff" _BACKTRACE_TRIPLES "C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;16;add_test;C:/Users/HUY/Desktop/cbmc/regression/libcprover-cpp/CMakeLists.txt;32;add_test_pl_profile;C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff/CMakeLists.txt;1;add_test_pl_tests;C:/Users/HUY/Desktop/cbmc/jbmc/regression/jdiff/CMakeLists.txt;0;")
